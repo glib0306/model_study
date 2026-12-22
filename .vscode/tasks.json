@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "backend: build", "type": "npm", "script": "build", "path": "backend", "problemMatcher": ["$tsc"] },
+    { "label": "backend: test", "type": "npm", "script": "test", "path": "backend", "group": "test" },
+    { "label": "frontend: typecheck", "type": "npm", "script": "typecheck", "path": "frontend", "problemMatcher": ["$tsc"] }
+  ]
+}

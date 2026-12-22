@@ -1,0 +1,59 @@
+{
+  "name": "mars",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MARS: one node_modules at the repository root shared by backend/ and frontend/ (npm 6 has no workspaces; Node resolves ../node_modules)",
+  "engines": {
+    "node": ">=12.22.0 <13",
+    "npm": ">=6.14.0 <7"
+  },
+  "scripts": {
+    "backend:build": "npm --prefix backend run build",
+    "backend:start": "npm --prefix backend run start",
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:typecheck": "npm --prefix backend run typecheck",
+    "backend:migrate": "npm --prefix backend run migrate",
+    "backend:create-admin": "npm --prefix backend run create-admin",
+    "backend:test": "npm --prefix backend run test",
+    "backend:restore-backup": "npm --prefix backend run restore-backup --",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:start": "npm --prefix frontend run start",
+    "frontend:typecheck": "npm --prefix frontend run typecheck",
+    "build": "npm run backend:build && npm run frontend:build",
+    "typecheck": "npm run backend:typecheck && npm run frontend:typecheck",
+    "test:python": "cd ai-engine && .venv\\Scripts\\python.exe -m unittest tests.test_tasks",
+    "test": "npm run backend:test"
+  },
+  "dependencies": {
+    "@emotion/react": "11.11.4",
+    "@emotion/styled": "11.11.5",
+    "@mui/icons-material": "5.15.20",
+    "@mui/material": "5.15.20",
+    "bcryptjs": "2.4.3",
+    "cookie-parser": "1.4.6",
+    "dotenv": "16.0.3",
+    "express": "4.18.2",
+    "mysql2": "2.3.3",
+    "next": "12.3.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "ws": "8.13.0",
+    "zod": "3.22.4"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "2.4.2",
+    "@types/cookie-parser": "1.4.3",
+    "@types/express": "4.17.17",
+    "@types/jest": "27.5.2",
+    "@types/node": "12.20.55",
+    "@types/react": "18.2.48",
+    "@types/react-dom": "18.2.18",
+    "@types/supertest": "2.0.12",
+    "@types/ws": "8.5.4",
+    "jest": "27.5.1",
+    "supertest": "6.3.3",
+    "ts-jest": "27.1.5",
+    "typescript": "4.9.5"
+  }
+}

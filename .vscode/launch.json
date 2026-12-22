@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Backend (Express)",
+      "cwd": "${workspaceFolder}/backend",
+      "preLaunchTask": "backend: build",
+      "program": "${workspaceFolder}/backend/dist/src/server.js",
+      "outFiles": ["${workspaceFolder}/backend/dist/**/*.js"],
+      "sourceMaps": true
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Frontend (Next.js dev)",
+      "cwd": "${workspaceFolder}/frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"]
+    }
+  ],
+  "compounds": [{ "name": "MARS: backend + frontend", "configurations": ["Backend (Express)", "Frontend (Next.js dev)"] }]
+}

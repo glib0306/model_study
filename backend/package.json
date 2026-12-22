@@ -1,0 +1,26 @@
+{
+  "name": "mars-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MARS backend: Express API, auth, RBAC, audit logging. Dependencies live in the root package.json (shared ../node_modules).",
+  "engines": {
+    "node": ">=12.22.0 <13"
+  },
+  "scripts": {
+    "build": "node ../node_modules/typescript/bin/tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "dev": "node ../node_modules/typescript/bin/tsc -p tsconfig.json && node dist/src/server.js",
+    "typecheck": "node ../node_modules/typescript/bin/tsc -p tsconfig.json --noEmit",
+    "migrate": "node ../node_modules/typescript/bin/tsc -p tsconfig.json && node dist/scripts/migrate.js",
+    "create-admin": "node ../node_modules/typescript/bin/tsc -p tsconfig.json && node dist/scripts/create-admin.js",
+    "restore-backup": "node ../node_modules/typescript/bin/tsc -p tsconfig.json && node dist/scripts/restore-backup.js",
+    "test": "node ../node_modules/jest/bin/jest.js --runInBand"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/test"
+    ]
+  }
+}

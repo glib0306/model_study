@@ -1,0 +1,10 @@
+{
+  "typescript.tsdk": "backend/node_modules/typescript/lib",
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "editor.tabSize": 2,
+  "files.exclude": { "**/node_modules": true, "**/dist": true, "**/.next": true },
+  "search.exclude": { "**/node_modules": true, "**/dist": true, "**/.next": true, "**/package-lock.json": true },
+  "jest.rootPath": "backend"
+}

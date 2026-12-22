@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+.env
+*.log
+scripts/hardware-report.json
+# Large or local-only data never goes in git (SRS section 59)
+MARS_STORAGE/
+storage/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,15 @@
+{
+  "name": "mars-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MARS web UI. Dependencies live in the root package.json (shared ../node_modules).",
+  "engines": {
+    "node": ">=12.22.0 <13"
+  },
+  "scripts": {
+    "dev": "node ../node_modules/next/dist/bin/next dev -p 3000 -H 127.0.0.1",
+    "build": "node ../node_modules/next/dist/bin/next build",
+    "start": "node ../node_modules/next/dist/bin/next start -p 3000 -H 127.0.0.1",
+    "typecheck": "node ../node_modules/typescript/bin/tsc --noEmit"
+  }
+}
